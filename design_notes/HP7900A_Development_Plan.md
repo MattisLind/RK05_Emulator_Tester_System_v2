@@ -6,6 +6,8 @@ This plan turns the [compatibility study](HP7900A_13210_Feasibility_Study.md) in
 
 The hardware arrangement uses the existing HP double plug/cable intact, with the adapter at its single drive-end P3 connector. See the [adapter wiring and FPGA pin map](HP7900A_Adapter_Wiring.md).
 
+The [schematic completion checklist](HP7900A_Adapter_Wiring.md#schematic-completion-status) records the remaining circuit work. The finished adapter plugs into the emulator edge connector and presents a drive-style PCB edge for the original HP cable's P3 plug. The existing M993GW/A4 paddle and ribbon cables provide an emulator-side prototype connection.
+
 No HP firmware, FPGA instrumentation, flashing scripts, or hardware tests have been implemented by this document.
 
 ## Host connections
@@ -28,6 +30,29 @@ The existing [Pico programming instructions](../_binary_images/RPi_Pico/_Raspber
 The existing [FPGA programming instructions](../_binary_images/FPGA/_RK05%20Emulator%20FPGA%20Programming.pdf) disconnect the programming cable and cycle power after an update. Verify that the actual cable releases reset/configuration signals when idle, or provide a way to isolate them. Use reprogrammable SPI flash; keep one-time NVCM programming outside the development workflow.
 
 Record the USB device identities, serial ports, programmer model, board revision, adapter wiring revision, and 13210A PCA revisions when the hardware is available. Exact programmer command-line support and host drivers must be established with the actual cable before promising fully automatic flashing.
+
+## FPGA and Pico signal allocation
+
+The adapter maps all thirteen HP command/select/address inputs to the FPGA through the main-board input buffers. The SN75107A receiver adds one FPGA input, `HP_FM_RX_N` on FPGA pin 99. Nine status/sector outputs plus `HP_FM_TX_N` and `HP_TX_ENABLE_N` on FPGA pins 58 and 80 use the existing open-collector output paths. The two HP FM conductors connect at the adapter's transceiver. No HP cable signal is assigned to a Pico GPIO. The complete assignment is in the [adapter pin map](HP7900A_Adapter_Pin_Map.csv).
+
+The existing Pico-to-FPGA wiring is established in the [v2 r03 schematic, sheets 1 and 4](../Schematics/RK05_Emulator-Tester_Main_Board_v2_r03.pdf) and the [v2-8 FPGA source archive and PCF](../Source_Code/FPGA_Emulator/Verilog_RK05_Emulator_v2-8.zip).
+
+| Pico GPIO | FPGA U1 pin | Direction and function |
+| --- | --- | --- |
+| GP16 | 47 | FPGA to Pico, SPI MISO |
+| GP17 | 50 | Pico to FPGA, SPI chip select, active low |
+| GP18 | 49 | Pico to FPGA, SPI clock |
+| GP19 | 48 | Pico to FPGA, SPI MOSI |
+| GP4 | 76 | FPGA to Pico, command interrupt |
+| GP3 | 138 | Pico to FPGA, logic reset, active low |
+
+GP2 drives the main board's existing RK DC LOW bus path and is outside the HP mapping. GP5 goes to a test pad on v2 r03. The HP build still needs an FPGA constraints file using the proposed assignments and a shared SPI register definition for commands, status, SDRAM addressing, and diagnostics. The Pico owns media images, SD I/O, the front panel, and host diagnostics. The FPGA handles HP command timing, sector timing, and the FM bitstream.
+
+### Pico 2 option
+
+The non-wireless Raspberry Pi Pico 2 is a candidate for the existing 40-pin module position. Its RP2350 provides 520 kB of RAM and 4 MB of flash, compared with 264 kB and 2 MB on Pico 1. That gives more space for media buffers and diagnostics. FPGA timing and fit still depend on the iCE40HX1K, and the full image still uses the existing SDRAM. [Raspberry Pi Pico-series documentation](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html)
+
+Keep Pico 1 as the bring-up baseline. Use a separate build directory and an RP2350-capable SDK with `-DPICO_BOARD=pico2` when testing the upgrade. Check the FatFs/SD build, FPGA SPI and interrupt behavior, reset, SWD access, and installed-board USB power before qualifying the module. No Pico 2 build or hardware test has been performed. [Raspberry Pi Pico SDK](https://github.com/raspberrypi/pico-sdk)
 
 ## Debug architecture
 

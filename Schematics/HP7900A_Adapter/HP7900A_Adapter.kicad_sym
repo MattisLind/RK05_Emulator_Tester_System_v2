@@ -1,0 +1,960 @@
+(kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)
+(symbol "MC34063ABN" (pin_names (offset 0.762) )  (in_bom yes) (on_board yes) (property "Reference" "U" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "MC34063ABN" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Package_DIP:DIP-8_W7.62mm" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "https://www.st.com/resource/en/datasheet/mc34063ab.pdf" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "MC34063ABN_0_1" (rectangle (start -15.2400 5.0800) (end 15.2400 -5.0800) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "MC34063ABN_1_1" (pin power_in line (at -20.3200 3.8100 0) (length 5.08) (name "VCC" (effects (font (size 1 1)) )) (number "6" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 1.2700 0) (length 5.08) (name "IPK" (effects (font (size 1 1)) )) (number "7" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -20.3200 -1.2700 0) (length 5.08) (name "DRC" (effects (font (size 1 1)) )) (number "8" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -3.8100 0) (length 5.08) (name "CII" (effects (font (size 1 1)) )) (number "5" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 20.3200 3.8100 180) (length 5.08) (name "SWC" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 20.3200 1.2700 180) (length 5.08) (name "SWE" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 20.3200 -1.2700 180) (length 5.08) (name "CT" (effects (font (size 1 1)) )) (number "3" (effects (font (size 0.9 0.9)) ))) (pin power_in line (at 20.3200 -3.8100 180) (length 5.08) (name "GND" (effects (font (size 1 1)) )) (number "4" (effects (font (size 0.9 0.9)) )))))
+(symbol "Resistor_Power" (pin_names (offset 0.762) (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Resistor_Power" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Resistor_Power_0_1" (rectangle (start -2.5400 0.8255) (end 2.5400 -0.8255) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -2.5400 0.0000) (xy -2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 2.5400 0.0000) (xy 2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "Resistor_Power_1_1" (pin passive line (at -7.6200 0.0000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 7.6200 0.0000 180) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) )))))
+(symbol "Inductor" (pin_names (offset 0.762) (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "L" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Inductor" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Inductor_0_1" (polyline (pts (xy -2.5400 0.0000) (xy -2.0320 1.0160) (xy -1.5240 0.0000) (xy -1.0160 1.0160) (xy -0.5080 0.0000) (xy 0.0000 1.0160) (xy 0.5080 0.0000) (xy 1.0160 1.0160) (xy 1.5240 0.0000) (xy 2.0320 1.0160) (xy 2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -2.5400 0.0000) (xy -2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 2.5400 0.0000) (xy 2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "Inductor_1_1" (pin passive line (at -7.6200 0.0000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 7.6200 0.0000 180) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) )))))
+(symbol "Schottky" (pin_names (offset 0.762) (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "D" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Schottky" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Schottky_0_1" (polyline (pts (xy -2.1590 -1.6510) (xy -2.1590 1.6510) (xy 1.2700 0.0000) (xy -2.1590 -1.6510)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 0.6350 1.6510) (xy 1.2700 1.6510) (xy 1.2700 -1.6510) (xy 1.9050 -1.6510)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -2.5400 0.0000) (xy -2.1590 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 1.2700 0.0000) (xy 2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "Schottky_1_1" (pin passive line (at -7.6200 0.0000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 7.6200 0.0000 180) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) )))))
+(symbol "Capacitor" (pin_names (offset 0.762) (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "C" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Capacitor" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Capacitor_0_1" (polyline (pts (xy -0.6350 -1.7780) (xy -0.6350 1.7780)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 0.6350 -1.7780) (xy 0.6350 1.7780)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -2.5400 0.0000) (xy -0.6350 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 0.6350 0.0000) (xy 2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "Capacitor_1_1" (pin passive line (at -7.6200 0.0000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 7.6200 0.0000 180) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) )))))
+(symbol "Electrolytic" (pin_names (offset 0.762) (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "C" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Electrolytic" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Electrolytic_0_1" (polyline (pts (xy -0.6350 -1.7780) (xy -0.6350 1.7780)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 0.6350 -1.7780) (xy 0.6350 1.7780)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -1.2700 2.2860) (xy -2.5400 2.2860)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -1.9050 1.6510) (xy -1.9050 2.9210)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -2.5400 0.0000) (xy -0.6350 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 0.6350 0.0000) (xy 2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "Electrolytic_1_1" (pin passive line (at -7.6200 0.0000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 7.6200 0.0000 180) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) )))))
+(symbol "Resistor" (pin_names (offset 0.762) (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Resistor" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Resistor_0_1" (rectangle (start -2.5400 0.8255) (end 2.5400 -0.8255) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -2.5400 0.0000) (xy -2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 2.5400 0.0000) (xy 2.5400 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "Resistor_1_1" (pin passive line (at -7.6200 0.0000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 7.6200 0.0000 180) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) )))))
+(symbol "Negative_rail_flag" (pin_names (offset 0.762) )  (in_bom yes) (on_board yes) (property "Reference" "#" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Negative_rail_flag" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Negative_rail_flag_0_1" (rectangle (start -2.5400 1.2700) (end 2.5400 -1.2700) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Negative_rail_flag_1_1" (pin power_out line (at 7.6200 0.0000 180) (length 5.08) (name "" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) )))))
+(symbol "SN75110AN" (pin_names (offset 0.762) )  (in_bom yes) (on_board yes) (property "Reference" "U" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "SN75110AN" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn75112.pdf" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "SN75110AN_0_1" (rectangle (start -15.2400 8.8900) (end 15.2400 -8.8900) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "SN75110AN_1_1" (pin input line (at -20.3200 7.6200 0) (length 5.08) (name "1A" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 5.0800 0) (length 5.08) (name "1B" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 2.5400 0) (length 5.08) (name "1C" (effects (font (size 1 1)) )) (number "3" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 0.0000 0) (length 5.08) (name "D" (effects (font (size 1 1)) )) (number "10" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -2.5400 0) (length 5.08) (name "2C" (effects (font (size 1 1)) )) (number "4" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -5.0800 0) (length 5.08) (name "2A" (effects (font (size 1 1)) )) (number "5" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -7.6200 0) (length 5.08) (name "2B" (effects (font (size 1 1)) )) (number "6" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 7.6200 180) (length 5.08) (name "1Y" (effects (font (size 1 1)) )) (number "13" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 5.0800 180) (length 5.08) (name "1Z" (effects (font (size 1 1)) )) (number "12" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 2.5400 180) (length 5.08) (name "2Y" (effects (font (size 1 1)) )) (number "8" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 0.0000 180) (length 5.08) (name "2Z" (effects (font (size 1 1)) )) (number "9" (effects (font (size 0.9 0.9)) ))) (pin power_in line (at 20.3200 -2.5400 180) (length 5.08) (name "VCC+" (effects (font (size 1 1)) )) (number "14" (effects (font (size 0.9 0.9)) ))) (pin power_in line (at 20.3200 -5.0800 180) (length 5.08) (name "VCC-" (effects (font (size 1 1)) )) (number "11" (effects (font (size 0.9 0.9)) ))) (pin power_in line (at 20.3200 -7.6200 180) (length 5.08) (name "GND" (effects (font (size 1 1)) )) (number "7" (effects (font (size 0.9 0.9)) )))))
+(symbol "SN75107AN" (pin_names (offset 0.762) )  (in_bom yes) (on_board yes) (property "Reference" "U" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "SN75107AN" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn75107a.pdf" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "SN75107AN_0_1" (rectangle (start -15.2400 8.8900) (end 15.2400 -8.8900) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "SN75107AN_1_1" (pin input line (at -20.3200 7.6200 0) (length 5.08) (name "1A" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 5.0800 0) (length 5.08) (name "1B" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 2.5400 0) (length 5.08) (name "1G" (effects (font (size 1 1)) )) (number "5" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 0.0000 0) (length 5.08) (name "S" (effects (font (size 1 1)) )) (number "6" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -2.5400 0) (length 5.08) (name "2A" (effects (font (size 1 1)) )) (number "12" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -5.0800 0) (length 5.08) (name "2B" (effects (font (size 1 1)) )) (number "11" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -7.6200 0) (length 5.08) (name "2G" (effects (font (size 1 1)) )) (number "8" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 7.6200 180) (length 5.08) (name "1Y" (effects (font (size 1 1)) )) (number "4" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 5.0800 180) (length 5.08) (name "2Y" (effects (font (size 1 1)) )) (number "9" (effects (font (size 0.9 0.9)) ))) (pin no_connect line (at 20.3200 2.5400 180) (length 5.08) (name "NC" (effects (font (size 1 1)) )) (number "3" (effects (font (size 0.9 0.9)) ))) (pin no_connect line (at 20.3200 0.0000 180) (length 5.08) (name "NC" (effects (font (size 1 1)) )) (number "10" (effects (font (size 0.9 0.9)) ))) (pin power_in line (at 20.3200 -2.5400 180) (length 5.08) (name "VCC+" (effects (font (size 1 1)) )) (number "14" (effects (font (size 0.9 0.9)) ))) (pin power_in line (at 20.3200 -5.0800 180) (length 5.08) (name "VCC-" (effects (font (size 1 1)) )) (number "13" (effects (font (size 0.9 0.9)) ))) (pin power_in line (at 20.3200 -7.6200 180) (length 5.08) (name "GND" (effects (font (size 1 1)) )) (number "7" (effects (font (size 0.9 0.9)) )))))
+(symbol "CD74ACT02E" (pin_names (offset 0.762) )  (in_bom yes) (on_board yes) (property "Reference" "U" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "CD74ACT02E" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74act02.pdf" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "CD74ACT02E_0_1" (rectangle (start -15.2400 10.1600) (end 15.2400 -10.1600) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "CD74ACT02E_1_1" (pin input line (at -20.3200 8.8900 0) (length 5.08) (name "1A" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 6.3500 0) (length 5.08) (name "1B" (effects (font (size 1 1)) )) (number "3" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 3.8100 0) (length 5.08) (name "2A" (effects (font (size 1 1)) )) (number "5" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 1.2700 0) (length 5.08) (name "2B" (effects (font (size 1 1)) )) (number "6" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -1.2700 0) (length 5.08) (name "3A" (effects (font (size 1 1)) )) (number "8" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -3.8100 0) (length 5.08) (name "3B" (effects (font (size 1 1)) )) (number "9" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -6.3500 0) (length 5.08) (name "4A" (effects (font (size 1 1)) )) (number "11" (effects (font (size 0.9 0.9)) ))) (pin input line (at -20.3200 -8.8900 0) (length 5.08) (name "4B" (effects (font (size 1 1)) )) (number "12" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 8.8900 180) (length 5.08) (name "1Y" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 6.3500 180) (length 5.08) (name "2Y" (effects (font (size 1 1)) )) (number "4" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 3.8100 180) (length 5.08) (name "3Y" (effects (font (size 1 1)) )) (number "10" (effects (font (size 0.9 0.9)) ))) (pin output line (at 20.3200 1.2700 180) (length 5.08) (name "4Y" (effects (font (size 1 1)) )) (number "13" (effects (font (size 0.9 0.9)) ))) (pin power_in line (at 20.3200 -1.2700 180) (length 5.08) (name "VCC" (effects (font (size 1 1)) )) (number "14" (effects (font (size 0.9 0.9)) ))) (pin power_in line (at 20.3200 -3.8100 180) (length 5.08) (name "GND" (effects (font (size 1 1)) )) (number "7" (effects (font (size 0.9 0.9)) )))))
+(symbol "TX_Arm" (pin_names (offset 0.762) )  (in_bom yes) (on_board yes) (property "Reference" "J" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "TX_Arm" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "TX_Arm_0_1" (rectangle (start -7.6200 1.2700) (end 7.6200 -1.2700) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "TX_Arm_1_1" (pin passive line (at -12.7000 0.0000 0) (length 5.08) (name "INHIBIT" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 12.7000 0.0000 180) (length 5.08) (name "GND" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) )))))
+(symbol "HP_P3_Edge_48"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "HP_P3_Edge_48"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "HP_P3_Edge_48_0_1"
+				(rectangle
+					(start -12.7 31.75)
+					(end 12.7 -29.21)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "HP_P3_Edge_48_1_1"
+				(pin passive line
+					(at -17.78 30.48 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 30.48 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 27.94 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 27.94 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 25.4 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 25.4 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "C"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 22.86 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 22.86 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "D"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 20.32 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 20.32 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "E"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 17.78 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 17.78 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "F"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 15.24 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 15.24 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "H"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 12.7 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 12.7 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "J"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 10.16 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "K"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "L"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "M"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "N"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "P"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "R"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -5.08 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -5.08 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "S"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -7.62 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "T"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -10.16 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "U"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -12.7 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -12.7 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "V"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -15.24 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -15.24 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "W"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -17.78 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -17.78 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "X"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -20.32 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -20.32 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "Y"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -22.86 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -22.86 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "Z"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -25.4 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -25.4 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "AA"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -27.94 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -27.94 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "BB"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+		)
+(symbol "Emulator_Edge_A" (pin_names (offset 0.762) )  (in_bom yes) (on_board yes) (property "Reference" "J" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Emulator_Edge_A" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Emulator_Edge_A_0_1" (rectangle (start -6.3500 11.4300) (end 6.3500 -11.4300) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Emulator_Edge_A_1_1" (pin passive line (at -11.4300 10.1600 0) (length 5.08) (name "K1" (effects (font (size 1 1)) )) (number "K1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 7.6200 0) (length 5.08) (name "D1" (effects (font (size 1 1)) )) (number "D1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 5.0800 0) (length 5.08) (name "L1" (effects (font (size 1 1)) )) (number "L1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 2.5400 0) (length 5.08) (name "C1" (effects (font (size 1 1)) )) (number "C1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 0.0000 0) (length 5.08) (name "F1" (effects (font (size 1 1)) )) (number "F1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 -2.5400 0) (length 5.08) (name "J1" (effects (font (size 1 1)) )) (number "J1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 -5.0800 0) (length 5.08) (name "E1" (effects (font (size 1 1)) )) (number "E1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 -7.6200 0) (length 5.08) (name "H1" (effects (font (size 1 1)) )) (number "H1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 -10.1600 0) (length 5.08) (name "J2" (effects (font (size 1 1)) )) (number "J2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 10.1600 180) (length 5.08) (name "K2" (effects (font (size 1 1)) )) (number "K2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 7.6200 180) (length 5.08) (name "P2" (effects (font (size 1 1)) )) (number "P2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 5.0800 180) (length 5.08) (name "B1" (effects (font (size 1 1)) )) (number "B1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 2.5400 180) (length 5.08) (name "H2" (effects (font (size 1 1)) )) (number "H2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 0.0000 180) (length 5.08) (name "R2" (effects (font (size 1 1)) )) (number "R2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 -2.5400 180) (length 5.08) (name "F2" (effects (font (size 1 1)) )) (number "F2" (effects (font (size 0.9 0.9)) ))) (pin power_out line (at 11.4300 -5.0800 180) (length 5.08) (name "A2" (effects (font (size 1 1)) )) (number "A2" (effects (font (size 0.9 0.9)) ))) (pin power_out line (at 11.4300 -7.6200 180) (length 5.08) (name "B2" (effects (font (size 1 1)) )) (number "B2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 -10.1600 180) (length 5.08) (name "C2" (effects (font (size 1 1)) )) (number "C2" (effects (font (size 0.9 0.9)) )))))
+(symbol "Emulator_Edge_B" (pin_names (offset 0.762) )  (in_bom yes) (on_board yes) (property "Reference" "J" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Emulator_Edge_B" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Emulator_Edge_B_0_1" (rectangle (start -6.3500 8.8900) (end 6.3500 -8.8900) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Emulator_Edge_B_1_1" (pin passive line (at -11.4300 7.6200 0) (length 5.08) (name "H1" (effects (font (size 1 1)) )) (number "H1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 5.0800 0) (length 5.08) (name "M2" (effects (font (size 1 1)) )) (number "M2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 2.5400 0) (length 5.08) (name "R1" (effects (font (size 1 1)) )) (number "R1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 0.0000 0) (length 5.08) (name "L1" (effects (font (size 1 1)) )) (number "L1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 -2.5400 0) (length 5.08) (name "K2" (effects (font (size 1 1)) )) (number "K2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 -5.0800 0) (length 5.08) (name "J1" (effects (font (size 1 1)) )) (number "J1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -11.4300 -7.6200 0) (length 5.08) (name "N1" (effects (font (size 1 1)) )) (number "N1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 7.6200 180) (length 5.08) (name "N2" (effects (font (size 1 1)) )) (number "N2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 5.0800 180) (length 5.08) (name "S2" (effects (font (size 1 1)) )) (number "S2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 2.5400 180) (length 5.08) (name "K1" (effects (font (size 1 1)) )) (number "K1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 0.0000 180) (length 5.08) (name "A2" (effects (font (size 1 1)) )) (number "A2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 -2.5400 180) (length 5.08) (name "B2" (effects (font (size 1 1)) )) (number "B2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 11.4300 -5.0800 180) (length 5.08) (name "C2" (effects (font (size 1 1)) )) (number "C2" (effects (font (size 0.9 0.9)) )))))
+(symbol "Bussed_DIP16" (pin_names (offset 0.762) )  (in_bom yes) (on_board yes) (property "Reference" "RN" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "Bussed_DIP16" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Package_DIP:DIP-16_W7.62mm_Socket" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Bussed_DIP16_0_1" (rectangle (start -8.8900 16.5100) (end 8.8900 -16.5100) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Bussed_DIP16_1_1" (pin passive line (at -13.9700 15.2400 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 12.7000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 10.1600 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "3" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 7.6200 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "4" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 5.0800 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "5" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 2.5400 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "6" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 0.0000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "7" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 -2.5400 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "8" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 -5.0800 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "9" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 -7.6200 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "10" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 -10.1600 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "11" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 -12.7000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "12" (effects (font (size 0.9 0.9)) ))) (pin passive line (at -13.9700 -15.2400 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "13" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 13.9700 15.2400 180) (length 5.08) (name "COM" (effects (font (size 1 1)) )) (number "16" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 13.9700 10.1600 180) (length 5.08) (name "NC" (effects (font (size 1 1)) )) (number "14" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 13.9700 7.6200 180) (length 5.08) (name "NC" (effects (font (size 1 1)) )) (number "15" (effects (font (size 0.9 0.9)) )))))
+(symbol "FM_Term_Shunt" (pin_names (offset 0.762) (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "JP" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Value" "FM_Term_Shunt" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "FM_Term_Shunt_0_1" (circle (center -1.9050 0.0000) (radius 0.65) (stroke (width 0.254) (type default)) (fill (type none)))(circle (center 1.9050 0.0000) (radius 0.65) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -2.5400 0.0000) (xy -2.5527 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 2.5400 0.0000) (xy 2.5527 0.0000)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "FM_Term_Shunt_1_1" (pin passive line (at -7.6200 0.0000 0) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 0.9 0.9)) ))) (pin passive line (at 7.6200 0.0000 180) (length 5.08) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 0.9 0.9)) )))))
+)

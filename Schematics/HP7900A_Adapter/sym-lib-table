@@ -1,0 +1,2 @@
+(sym_lib_table (version 7)
+  (lib (name "HP7900A")(type "KiCad")(uri "${KIPRJMOD}/HP7900A_Adapter.kicad_sym")(options "")(descr "HP7900A adapter symbols")))
